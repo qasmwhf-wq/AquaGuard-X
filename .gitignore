@@ -1,0 +1,10 @@
+Private/
+arduino_secrets.h
+secrets.h
+.env
+.env.*
+*_Secret_Key.pdf
+Arduino Device Secret Key*.pdf
+desktop.ini
+Thumbs.db
+.git-old/
